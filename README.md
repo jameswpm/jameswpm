@@ -20,10 +20,10 @@ A lot of my time goes into the not-so-glamorous but important parts: tracing age
 | Area | Stack |
 |---|---|
 | Languages | Python, Java, PHP |
-| LLM and agents | LangGraph, LlamaIndex, LangChain, CrewAI, RAG / GraphRAG |
+| LLM and agents | LangGraph, LangChain, RAG / GraphRAG |
 | ML | PyTorch, PyTorch Geometric |
-| Evaluation | LangSmith (tracing and comparing agent runs) |
-| Engineering | Docker, GitHub Actions, Kubernetes (as a developer), GCP |
+| Evaluation | LangSmith (tracing and comparing agent runs), MLFlow |
+| Engineering | Docker, GitHub Actions, Kubernetes, GCP |
 
 ## Find me
 
@@ -35,7 +35,9 @@ A lot of my time goes into the not-so-glamorous but important parts: tracing age
 ## Outside work
 
 My main hobby ~and obsession~ is comic books. I like to read, discuss, analyze, and share my thoughts regarding what I'm reading.
-I've also been a video game player for as long as I can remember, and I like following news and analysis about games. 
+
+I've also been a video game player for as long as I can remember, and I like following news and analysis about games.
+
 I speak English, French, and Portuguese.
 
 <!-- Optional: add a "Selected projects" section here once you pin or publish repositories. -->
